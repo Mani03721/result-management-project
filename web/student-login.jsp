@@ -31,7 +31,7 @@
                 <a href="student-reg.jsp" class="btn btn-success w-100 mt-2">Sign Up</a>
 
                 <div class="text-center mt-3">
-                    <a href="index.jsp">Home</a>
+                    <a href="index.html">Home</a>
                 </div>
 
             </form>
