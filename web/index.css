@@ -1,0 +1,137 @@
+.navbar{
+    background:darkblue;
+    color: white;
+    display: flex;
+    justify-content:space-between;
+    padding: 12px 25px;
+    align-items:center;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+.logo{
+    font-size: 22px;
+    font-weight: bold;
+}
+.logo:hover{
+    color: #00d4ff;
+}
+.menu{
+    display: flex;
+    list-style: none;
+    gap:25px;
+}
+.menu li a{
+    text-decoration: none;
+    color: white;
+    font-size: 17px;
+}
+.menu li a:hover{
+    color: #00d4ff;
+}
+#menu-toggle{
+    display: none;
+}
+.menu-icon{
+    display: none;
+    font-size: 28px;
+    cursor: pointer;
+}
+@media(max-width:700px){
+    .menu{
+        flex-direction:column;
+        background: #000428;
+        width: 100%;
+        display: none;
+        text-align: center;
+        padding: 10px 0;
+    }
+    .menu-icon{
+        display: block;
+    }
+    #menu-toggle:checked ~ .menu{
+        display: flex;
+    }
+}
+
+body{
+    font-family: arial,sans-serif;
+    padding: 0;
+    margin: 2px;
+    background: #f8f8f8;
+    background-color: lightblue;
+}
+.container{
+   display: flex;
+    gap: 20px;
+    padding: 5px;           /* OK */
+    margin-bottom: 0;
+    padding-bottom: 0;
+}
+.left,.right{
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+    min-height: 410px;   
+    height: auto;        
+
+    flex: 1;
+}
+.left{
+    flex: 1.2;
+}
+.right{
+    background: black;
+}
+.slider{
+    position: relative;
+    width: 100%;
+    height: 350px;
+    overflow: hidden;
+    border-radius: 10px;
+}
+.slide{
+    width: 100%;
+    height: 350px;
+    object-fit: cover;
+    display: none;
+}
+.slide.active{
+    display: block;
+}
+.prev,.next{
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    background: rgba(0,0,0,0.5);
+    padding: 10px 14px;
+    border: none;
+    color: white;
+    font-size: 20px;
+    border-radius: 50%;
+    cursor: pointer;
+}
+.prev{
+    left: 10px;
+}
+.next{
+    right: 10px;
+}
+@media screen and (max-width:700px){
+    .container{
+        flex-direction: column;
+    }
+}
+.footer {
+    width: 100%;
+    background: #222;
+    color: #fff;
+    text-align: center;
+    padding: 17px 0;
+    margin-top: 4px;           
+    font-size: 14px;
+}
+
+.footer p {
+    margin-top: 10px;
+}

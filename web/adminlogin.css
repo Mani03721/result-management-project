@@ -1,0 +1,75 @@
+body{
+    margin: 0;
+    padding: 0;
+    font-family: Arial,sans-serif;
+    background-image: url(./images/log.jpg);
+    height: 100vh;
+    display: flex;
+     background-size: cover;
+    background-position: center;
+    justify-content:center;
+    align-items:center;
+}
+.login-box{
+    background: white;
+    width: 350px;
+    padding:30px;
+    border-radius: 12px;
+    box-shadow: 0 0 15px rgba(0,0,0,0.3);
+}
+.login-box h2{
+    text-align: center;
+    margin-bottom: 20px;
+    color: #003366;
+}
+.input-group{
+    margin-bottom: 15px;
+}
+.input-group label{
+    font-size: 14px;
+    font-weight: bold;
+    display: block;
+    margin-bottom: 5px;
+}
+.input-group input{
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 15px;
+}
+.btn-login{
+    width: 100px;
+    padding: 12px;
+    background: #003366;
+    color: white;
+    border: none;
+    font-size: 15px;
+    border-radius: 6px;
+    align-items: center;
+    cursor: pointer;
+    margin: 10px auto 0 auto;   
+    display: block; 
+}
+.btn-login:hover{
+    background: #004d99;
+}
+.back-link{
+    text-align: center;
+    margin: 15px;
+}
+.back-link a{
+    color: #003366;
+    text-decoration: none;
+    font-size: 14px;
+}
+.back-link a:hover{
+    text-decoration: underline;
+}
+
+@media(max-width:400px){
+    .login-box{
+        width: 90%;
+        padding: 20px;
+    }
+}
