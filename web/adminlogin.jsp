@@ -28,7 +28,7 @@
     </form>
 
     <div class="back-link">
-        <a href="index.jsp">← Back to Home</a>
+        <a href="index.html">← Back to Home</a>
     </div>
 
 </div>
